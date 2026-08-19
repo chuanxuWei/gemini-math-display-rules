@@ -1,9 +1,11 @@
+
+
 # gemini-math-display-rules
 
 ## English
 A comprehensive guide to fix math formula rendering issues on Gemini web interface.
 
-This repository provides strict LaTeX formatting rules to ensure stable, cross‑platform math rendering on Gemini's web UI.
+This repository provides strict LaTeX formatting rules to ensure stable, cross‑platform math rendering on Gemini's web UI. The rule file also requires Gemini to answer in Chinese.
 See: geminimathdisplayrules.md
 
 ## Usage Instructions
